@@ -3,10 +3,10 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const nodesData = {
   MR: { label: 'MR', type: 'center', target: '#about' },
-  LLMs: { label: 'LLMs', type: 'primary', target: '#projects', sub: ['Prompt Engineering', 'RAG', 'Reasoning', 'OpenAI APIs'] },
-  Agents: { label: 'AI Agents', type: 'primary', target: '#projects', sub: ['LangGraph', 'Tool Calling', 'Memory', 'Automation'] },
-  Speech: { label: 'Speech AI', type: 'primary', target: '#projects', sub: ['Whisper', 'Coqui TTS', 'Real-time Voice'] },
-  OCR: { label: 'OCR', type: 'primary', target: '#projects', sub: ['EasyOCR', 'Vision AI', 'Medicine Recognition'] },
+  LLMs: { label: 'LLMs', type: 'primary', target: '#projects', sub: ['Prompt Engineering', 'RAG', 'Reasoning', 'Gemini & Groq APIs'] },
+  Agents: { label: 'AI Agents', type: 'primary', target: '#projects', sub: ['Orchestration', 'Tool Calling', 'Memory', 'Deterministic Routing'] },
+  Speech: { label: 'Speech AI', type: 'primary', target: '#projects', sub: ['Whisper ASR', 'IndicParler TTS', 'Speech Processing'] },
+  OCR: { label: 'OCR', type: 'primary', target: '#projects', sub: ['Pytesseract', 'OpenCV', 'Medicine Recognition'] },
   FastAPI: { label: 'FastAPI', type: 'secondary', target: '#focus' },
   Python: { label: 'Python', type: 'secondary', target: '#focus' },
   Docker: { label: 'Docker', type: 'secondary', target: '#focus' },
@@ -122,7 +122,7 @@ export default function NeuralNetwork() {
       {/* Connections (SVG) */}
       <svg style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none', zIndex: 1 }}>
         <AnimatePresence>
-          {connections.map(([from, to], i) => {
+          {connections.map(([from, to]) => {
             const start = layout[from];
             const end = layout[to];
             if (!start || !end || start.opacity === 0 || end.opacity === 0) return null;
@@ -144,7 +144,7 @@ export default function NeuralNetwork() {
         </AnimatePresence>
 
         {/* Moving Particles along lines */}
-        {!prefersReducedMotion && connections.map(([from, to], i) => {
+        {!prefersReducedMotion && connections.map(([from, to]) => {
           const start = layout[from];
           const end = layout[to];
           if (!start || !end || start.opacity === 0 || end.opacity === 0) return null;

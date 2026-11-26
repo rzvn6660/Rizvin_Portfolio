@@ -8,23 +8,23 @@ const publicRepos = [
   {
     name: 'orma-ai',
     url: 'https://github.com/rzvn6660/orma-ai',
-    description: 'Assistive voice-first AI memory & daily living companion with deterministic medication adherence and emergency escalation.',
+    description: 'English-first voice memory and daily living assistant with deterministic medication workflows, Groq Whisper ASR, and dual-LLM failover.',
     lang: 'Python',
-    stack: ['FastAPI', 'LangGraph', 'Docker', 'React']
+    stack: ['FastAPI', 'React 19', 'Groq Whisper', 'Docker']
   },
   {
     name: 'Multilingual-AI',
     url: 'https://github.com/rzvn6660/Multilingual-AI',
-    description: 'Speech-to-speech AI assistant for Santali tribal communities integrating low-resource ASR, neural machine translation, and LLM reasoning.',
+    description: 'Santali speech-to-speech AI assistant combining IndicConformer ASR, IndicTrans2 translation, offline SQLite cache, and multi-LLM failover.',
     lang: 'Python',
     stack: ['IndicConformer', 'IndicTrans2', 'Flask', 'Docker']
   },
   {
     name: 'Medi-fy',
     url: 'https://github.com/rzvn6660/Medi-fy',
-    description: 'Computer vision and NLP system extracting drug dosage and usage from medicine packaging with OpenFDA validation.',
+    description: 'Computer vision and OCR system extracting drug names and usage from medicine labels using OpenCV, Pytesseract, Regex/FuzzyWuzzy, and OpenFDA.',
     lang: 'Python',
-    stack: ['OpenCV', 'Pytesseract OCR', 'NLP', 'Gradio']
+    stack: ['OpenCV & PIL', 'Pytesseract OCR', 'Regex & FuzzyWuzzy', 'Gradio']
   }
 ];
 

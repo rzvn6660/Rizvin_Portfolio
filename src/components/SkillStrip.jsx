@@ -1,13 +1,15 @@
 import React from 'react';
 import { useInView } from 'react-intersection-observer';
-import { Brain, Cpu, Server } from 'lucide-react';
+import { Code2, Brain, Cpu, Server, Wrench } from 'lucide-react';
 import { skillCategories } from '../data/skills';
 import './SkillStrip.css';
 
 const CATEGORY_ICONS = {
-  'core-ai': Brain,
-  'frameworks-tooling': Cpu,
-  'backend-infrastructure': Server
+  programming: Code2,
+  'ai-ml': Brain,
+  'llms-genai': Cpu,
+  'backend-apis': Server,
+  'tools-infra': Wrench
 };
 
 export default function SkillStrip() {
@@ -22,7 +24,7 @@ export default function SkillStrip() {
         <div className="section-header">
           <h2 className="section-title">Technical Focus</h2>
           <p className="section-subtitle">
-            AI systems, intelligent agents, speech, and multimodal engineering.
+            Technologies applied across open-source AI builds, coursework, and technical training—explicitly scoped by usage.
           </p>
         </div>
 
@@ -33,7 +35,7 @@ export default function SkillStrip() {
               <div
                 key={cat.id}
                 className="skills-category-card glass-panel"
-                style={{ '--card-delay': `${idx * 120}ms` }}
+                style={{ '--card-delay': `${idx * 90}ms` }}
               >
                 <div className="category-header">
                   <div className={`category-icon-wrap category-icon-${cat.id}`}>

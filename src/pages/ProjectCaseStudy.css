@@ -115,6 +115,75 @@
 }
 
 /* --------------------------------------------------------------------------
+   Metadata Pills & Recruiter Executive Overview
+   -------------------------------------------------------------------------- */
+.cs-meta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  color: var(--color-text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.cs-overview-panel {
+  padding: 1.5rem;
+  background: #0b0c10;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--border-radius-md);
+}
+
+.cs-overview-heading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 0.5rem;
+}
+
+.cs-overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-12);
+}
+
+@media (min-width: 720px) {
+  .cs-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.cs-overview-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 0.95rem 1.05rem;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: var(--border-radius-sm);
+}
+
+.cs-overview-highlight {
+  border-color: rgba(0, 229, 255, 0.2);
+  background: rgba(0, 229, 255, 0.035);
+}
+
+.cs-overview-label {
+  font-size: 0.7rem;
+  color: #4de8ff;
+}
+
+.cs-overview-card p {
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--color-text-secondary);
+}
+
+/* --------------------------------------------------------------------------
    Core Capabilities Panel (ORMA AI)
    -------------------------------------------------------------------------- */
 .cs-capabilities-panel {
@@ -159,6 +228,19 @@
   font-size: 0.75rem;
 }
 .status-shipped { color: #4db8ff; }
+.status-evaluated { color: #4de8ff; }
+.status-deterministic { color: #7dd3fc; }
+.status-experimental { color: #ffb74d; }
+.status-badge.status-shipped {
+  color: #7dd3fc;
+  border-color: rgba(77, 184, 255, 0.24);
+  background: rgba(77, 184, 255, 0.08);
+}
+.status-badge.status-beta {
+  color: #4de8ff;
+  border-color: rgba(0, 229, 255, 0.28);
+  background: rgba(0, 229, 255, 0.09);
+}
 .status-prototype { color: #ffb74d; }
 .status-in-progress { color: #4db8ff; }
 .status-planned { color: var(--color-text-tertiary); }
@@ -206,7 +288,8 @@
 
 .architecture-image {
   width: 100%;
-  max-height: 520px;
+  height: auto;
+  max-height: 540px;
   object-fit: contain;
   border-radius: 8px;
   display: block;

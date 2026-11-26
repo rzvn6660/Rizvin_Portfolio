@@ -12,8 +12,11 @@ function App() {
     <Router>
       <ScrollToTop />
       <div className="app-wrapper">
+        <a href="#main-content" className="skip-link visually-hidden">
+          Skip to main content
+        </a>
         <Navbar />
-        <main>
+        <main id="main-content" tabIndex={-1}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/projects/:slug" element={<ProjectCaseStudy />} />

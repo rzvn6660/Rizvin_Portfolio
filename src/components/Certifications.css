@@ -74,14 +74,10 @@
 
 .cert-description {
   color: var(--color-text-secondary);
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1.65;
   flex-grow: 1;
   margin-bottom: var(--space-24);
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .cert-skills {

@@ -5,9 +5,9 @@ export const experiences = [
     organization: 'Retechnox',
     location: 'Kozhikode, India',
     period: 'June 2025',
-    type: 'Internship',
-    description: 'Completed structured training covering robotics fundamentals including sensors, actuators, and system integration; studied core principles of robotics system architecture, signal processing, and component interfacing.',
-    skills: ['Robotics Architecture', 'Sensors & Actuators', 'System Integration', 'Signal Processing']
+    type: 'Online Training Programme',
+    description: 'Completed online training in robotics fundamentals covering sensors, actuators, system integration, signal processing, and component interfacing.',
+    skills: ['Sensors & Actuators', 'System Integration', 'Signal Processing', 'Component Interfacing']
   },
   {
     id: 'stem-robotics',
@@ -15,9 +15,9 @@ export const experiences = [
     organization: 'STEM Robotics',
     location: 'Thiruvananthapuram, India',
     period: 'June 2024',
-    type: 'Internship',
-    description: 'Implemented end-to-end ML workflows including data handling, preprocessing, feature engineering, and model deployment on real-world datasets. Gained exposure to production-grade AI workflows and applied machine learning models.',
-    skills: ['Machine Learning', 'Data Preprocessing', 'Feature Engineering', 'Model Deployment']
+    type: 'Short-Term Internship',
+    description: 'Completed a short-term internship studying AI, data science, and machine learning concepts from fundamentals toward practical application.',
+    skills: ['Artificial Intelligence', 'Data Science', 'Machine Learning', 'Applied Concepts']
   }
 ];
 
@@ -30,7 +30,7 @@ export const education = [
     location: 'Perinthalmanna, Kerala, India',
     period: 'Graduated: June 2026',
     score: 'CGPA: 7.7 / 10',
-    description: 'Specialized undergraduate engineering degree focused on Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Data Science systems.',
+    description: 'Undergraduate engineering degree focused on Artificial Intelligence, Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and Data Science fundamentals.',
     skills: ['Artificial Intelligence', 'Data Science', 'Machine Learning', 'Deep Learning', 'NLP', 'Computer Vision']
   }
 ];

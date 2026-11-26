@@ -6,6 +6,7 @@ import './ConnectResearch.css';
 const publicationData = {
   title: 'Voice to Empower: A Multilingual AI Solution for Tribal Inclusion',
   publisher: 'International Journal of Engineering Research & Technology (IJERT)',
+  paperId: 'IJERTV15IS080183',
   date: 'August 2026',
   doi: '10.5281/zenodo.21886786',
   doiUrl: 'https://doi.org/10.5281/zenodo.21886786',
@@ -39,7 +40,7 @@ export default function ConnectResearch() {
                   Journal Paper
                 </span>
                 <span className="publication-journal-meta">
-                  {publicationData.publisher} • {publicationData.date}
+                  {publicationData.publisher} • {publicationData.date} • {publicationData.paperId}
                 </span>
               </div>
             </div>
